@@ -1,0 +1,150 @@
+product_id,product_name,product_category
+PROD_0001,Ring Doorbell,Smart Home Devices
+PROD_0002,Oculus Quest,Gaming Consoles
+PROD_0003,Samsung Galaxy S22,Smartphones
+PROD_0004,External Hard Drive,Computer Accessories
+PROD_0005,MacBook Pro,Laptops
+PROD_0006,Range Hood,Kitchen Appliances
+PROD_0007,JBL Bluetooth Speaker,Audio Equipment
+PROD_0008,Sofa,Furniture
+PROD_0009,Air Fryer,Small Kitchen Appliances
+PROD_0010,Area Rug,Home Decor
+PROD_0011,Blender,Small Kitchen Appliances
+PROD_0012,Wall Art,Home Decor
+PROD_0013,Google Nest,Smart Home Devices
+PROD_0014,Curtains,Home Decor
+PROD_0015,Audio-Technica Turntable,
+PROD_0016,Nintendo Switch,Gaming Consoles
+PROD_0017,Table Lamp,Home Decor
+PROD_0018,Philips Hue Lights,Smart Home Devices
+PROD_0019,Xiaomi Mi 12,Smartphones
+PROD_0020,Sony Bravia,TVs
+PROD_0021,Xbox Series X,Gaming Consoles
+PROD_0022,OnePlus 10,Smartphones
+PROD_0023,Throw Pillows,Home Decor
+PROD_0024,Smart Thermostat,Smart Home Devices
+PROD_0025,Vizio SmartCast TV,TVs
+PROD_0026,Bookshelf,Furniture
+PROD_0027,LG OLED TV,TVs
+PROD_0028,Dishwasher,Kitchen Appliances
+PROD_0029,Blender,
+PROD_0030,Refrigerator,Kitchen Appliances
+PROD_0031,HP Spectre,Laptops
+PROD_0032,Steam Deck,Gaming Consoles
+PROD_0033,Samsung QLED TV,TVs
+PROD_0034,Audio-Technica Turntable,Audio Equipment
+PROD_0035,Steam Deck,
+PROD_0036,Dell XPS 15,Laptops
+PROD_0037,Lenovo Tab,Tablets
+PROD_0038,Food Processor,Small Kitchen Appliances
+PROD_0039,Microwave Oven,Kitchen Appliances
+PROD_0040,Amazon Echo,Smart Home Devices
+PROD_0041,Dutch Oven,Cookware
+PROD_0042,Google Pixel 6,Smartphones
+PROD_0043,Sheets,Bedding
+PROD_0044,Electric Range,Kitchen Appliances
+PROD_0045,Dining Table,Furniture
+PROD_0046,Bed Frame,Furniture
+PROD_0047,Microsoft Surface,Tablets
+PROD_0048,Coffee Maker,Small Kitchen Appliances
+PROD_0049,Toaster,Small Kitchen Appliances
+PROD_0050,Wall Art,
+PROD_0051,Lenovo ThinkPad,Laptops
+PROD_0052,TCL Roku TV,TVs
+PROD_0053,Office Desk,Furniture
+PROD_0054,Asus ROG,
+PROD_0055,iPhone 13,Smartphones
+PROD_0056,Sonos Speaker,Audio Equipment
+PROD_0057,Comforter Set,Bedding
+PROD_0058,Bose Headphones,Audio Equipment
+PROD_0059,iPhone 13,
+PROD_0060,Dell Inspiron Desktop,Desktop Computers
+PROD_0061,Asus ZenBook,Laptops
+PROD_0062,iPad Pro,Tablets
+PROD_0063,Cookware Set,Cookware
+PROD_0064,Asus ROG,Desktop Computers
+PROD_0065,Knife Set,Cookware
+PROD_0066,Mattress Topper,Bedding
+PROD_0067,Xiaomi Mi 12,
+PROD_0068,Mechanical Keyboard,Computer Accessories
+PROD_0069,Sony Soundbar,Audio Equipment
+PROD_0070,Logitech Mouse,Computer Accessories
+PROD_0071,Webcam,Computer Accessories
+PROD_0072,PlayStation 5,Gaming Consoles
+PROD_0073,Duvet Cover,Bedding
+PROD_0074,Baking Sheet,Cookware
+PROD_0075,Samsung Galaxy Tab,Tablets
+PROD_0076,Cast Iron Skillet,Cookware
+PROD_0077,iMac,Desktop Computers
+PROD_0078,USB-C Hub,Computer Accessories
+PROD_0079,Cookware Set,
+PROD_0080,Lenovo IdeaCentre,Desktop Computers
+PROD_0081,Curtains,
+PROD_0082,Sony Soundbar,
+PROD_0083,Table Lamp,
+PROD_0084,Amazon Fire HD,Tablets
+PROD_0085,Air Fryer,
+PROD_0086,Pillows,Bedding
+PROD_0087,HP Pavilion,Desktop Computers
+PROD_0088,Dell XPS 15,
+PROD_0089,MacBook Pro,
+PROD_0090,Samsung Galaxy S22,
+PROD_0091,Electric Range,
+PROD_0092,Dishwasher,
+PROD_0093,iMac,
+PROD_0094,Refrigerator,
+PROD_0095,Bose Headphones,
+PROD_0096,Philips Hue Lights,
+PROD_0097,Sonos Speaker,
+PROD_0098,JBL Bluetooth Speaker,
+PROD_0099,Xbox Series X,
+PROD_0100,Amazon Echo,
+PROD_0101,Google Nest,
+PROD_0102,Office Desk,
+PROD_0103,Smart Thermostat,
+PROD_0104,Sofa,
+PROD_0105,Comforter Set,
+PROD_0106,Logitech Mouse,
+PROD_0107,Google Pixel 6,
+PROD_0108,Oculus Quest,
+PROD_0109,Cast Iron Skillet,
+PROD_0110,Sony Bravia,
+PROD_0111,External Hard Drive,
+PROD_0112,OnePlus 10,
+PROD_0113,PlayStation 5,
+PROD_0114,Nintendo Switch,
+PROD_0115,Range Hood,
+PROD_0116,HP Pavilion,
+PROD_0117,Throw Pillows,
+PROD_0118,Dining Table,
+PROD_0119,Pillows,
+PROD_0120,Vizio SmartCast TV,
+PROD_0121,Duvet Cover,
+PROD_0122,Food Processor,
+PROD_0123,Ring Doorbell,
+PROD_0124,LG OLED TV,
+PROD_0125,Microwave Oven,
+PROD_0126,Bookshelf,
+PROD_0127,Samsung Galaxy Tab,
+PROD_0128,Amazon Fire HD,
+PROD_0129,Bed Frame,
+PROD_0130,Sheets,
+PROD_0131,TCL Roku TV,
+PROD_0132,Area Rug,
+PROD_0133,Dutch Oven,
+PROD_0134,Microsoft Surface,
+PROD_0135,Lenovo Tab,
+PROD_0136,Mattress Topper,
+PROD_0137,Lenovo IdeaCentre,
+PROD_0138,HP Spectre,
+PROD_0139,Lenovo ThinkPad,
+PROD_0140,Toaster,
+PROD_0141,Coffee Maker,
+PROD_0142,USB-C Hub,
+PROD_0143,Knife Set,
+PROD_0144,Asus ZenBook,
+PROD_0145,Dell Inspiron Desktop,
+PROD_0146,Mechanical Keyboard,
+PROD_0147,Samsung QLED TV,
+PROD_0148,Baking Sheet,
+PROD_0149,Webcam,
